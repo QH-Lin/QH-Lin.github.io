@@ -15,7 +15,7 @@ TocOpen: false
 math: true
 ---
 
-这篇《LLMs can't jump》讨论的不是“LLM 能否写出新颖文字”，而是一个更严格的问题：
+本文介绍 Google DeepMind 研究员 Tom Zahavy 于 2026 年 1 月 27 日发布的文章《LLMs can't jump》。它讨论的不是“LLM 能否写出新颖文字”，而是一个更严格的问题：
 
 > 只给 AI 爱因斯坦当年掌握的知识，它能不能主动发明“等效原理”这种全新的理论前提，并最终走向广义相对论？
 
