@@ -1,6 +1,6 @@
 ---
 title: "通向AGI（二）： 关于LLM的jump认知机制的探讨"
-date: 2026-08-28T18:30:00+08:00
+date: 2026-08-28T11:55:00+08:00
 draft: false
 tags:
   - AGI
