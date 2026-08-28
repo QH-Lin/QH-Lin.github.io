@@ -154,15 +154,13 @@ $$
 知识中心AI不是退回到纯符号系统，而是把数据学习与科学结构结合起来：
 
 $$
+\begin{aligned}
 \text{科学AI}
-=
-\text{数据学习}
-+
-\text{第一性原理}
-+
-\text{因果结构}
-+
-\text{领域约束}
+&=\text{数据学习}
++\text{第一性原理}
++\text{因果结构}
++\text{领域约束}
+\end{aligned}
 $$
 
 可注入的知识包括方程、知识图谱、逻辑规则、对称性、守恒律、变量类型和专家经验。系统还需要进行反事实和溯因推理：不仅回答“接下来会发生什么”，还要回答“如果干预某个变量会怎样”和“哪个原因最能解释当前结果”。
@@ -192,9 +190,7 @@ $$
 它的价值不是单次预测更准，而是用有限实验预算最大化信息增益：
 
 $$
-x_{t+1}
-=
-\arg\max_x
+x_{t+1}=\arg\max_x
 \mathbb{E}[\text{information gain}\mid x]
 $$
 
@@ -284,8 +280,7 @@ Krenn 团队的 Theseus 量子光学实验设计算法说明了这一点。机�
 
 $$
 r_t^{\text{curiosity}}
-=
-\lVert \hat{s}_{t+1}-s_{t+1}\rVert^2
+=\lVert \hat{s}_{t+1}-s_{t+1}\rVert^2
 $$
 
 但纯误差奖励会让智能体迷恋不可预测噪声。电视雪花或随机数可能比深刻规律带来更大误差，却没有科学价值。
@@ -360,9 +355,7 @@ $\epsilon$ 是认识误差，$E_{\text{cost}}$ 可以是能量、资源、内部
 普通Transformer的token概率为：
 
 $$
-P(v_i\mid c)
-=
-\frac{\exp(x_i/\tau)}
+P(v_i\mid c)=\frac{\exp(x_i/\tau)}
 {\sum_j\exp(x_j/\tau)}
 $$
 
@@ -458,9 +451,7 @@ $$
 第三是报告假设与已获得证据的一致率：
 
 $$
-\mathrm{HRA}
-=
-\frac{N_{\text{matched}}}{N}
+\mathrm{HRA}=\frac{N_{\text{matched}}}{N}
 $$
 
 HRA 高不等于假设正确，它只说明模型提出的规则能够解释自己看到的证据。
@@ -762,9 +753,7 @@ LLM可以轻易生成成千上万个假说。科学发现的瓶颈往往是：
 一个可能的综合评价可以写成：
 
 $$
-\mathrm{JumpScore}
-=
-N\times D\times T\times I
+\mathrm{JumpScore}=N\times D\times T\times I
 $$
 
 其中：
