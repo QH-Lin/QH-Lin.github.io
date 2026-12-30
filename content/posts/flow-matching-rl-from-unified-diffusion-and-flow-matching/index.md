@@ -20,7 +20,7 @@ math: true
 
 给定一个容易采样的噪声分布和一个目标数据分布，怎样先设计连接二者的概率路径，直接得到概率流 ODE，再额外构造同边际 SDE，并把它们与 Flow Matching、DDPM 和 DDIM 联系起来？
 
-本文以《Stochastic Interpolants: A Unifying Framework for Flows and Diffusions》为主，结合附录里的多篇文章以及gpt，整理而成。
+本文以《Stochastic Interpolants: A Unifying Framework for Flows and Diffusions》为主，结合附录里的多篇文章整理而成。
 
 > ODE 和 SDE 都是描述“一个状态如何随时间变化”的方程，区别在于有没有随机噪声。
 ODE：Ordinary Differential Equation，常微分方程。

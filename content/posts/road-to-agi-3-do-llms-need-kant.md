@@ -16,8 +16,6 @@ TocOpen: false
 math: true
 ---
 
-本文是由AI（GPT 5.6 sol）撰写，本人进行加工，删除了很多不认同与不重要之处，恰恰也反应了AI的一个局限，对 但 不正确。
-
 前两篇文章一直在追问同一个问题：大模型已经能写代码、做证明、查文献、调用工具，为什么我们仍然觉得它离真正的科学发现差了一步？
 
 第一篇《[通向 AGI（一）：LLM 最大能力局限——can't jump](https://qh-lin.github.io/posts/road-to-agi-1-llm-cant-jump/)》把科学发现写成：
